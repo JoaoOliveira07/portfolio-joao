@@ -91,7 +91,7 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* direita: o modo RPG como vitrine */}
+          {/* direita: o modo jogo (cidade 3D em Godot) como vitrine */}
           <motion.a
             {...rise(0.2)}
             href="/api/mode?mode=rpg"
@@ -99,8 +99,8 @@ export function Hero() {
           >
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
-                src="/images/rpg-preview.webp"
-                alt="Prévia do JOPES.EXE: a cidade isométrica do portfólio"
+                src="/images/cidade-preview.webp"
+                alt="Prévia da cidade 3D do portfólio, feita em Godot"
                 fill
                 priority
                 sizes="(min-width: 1024px) 560px, 100vw"

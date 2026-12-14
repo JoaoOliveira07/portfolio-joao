@@ -10,7 +10,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.redirect(new URL('/', request.url));
   }
 
-  const destination = mode === 'rpg' ? '/rpg/index.html' : '/pt';
+  const destination = mode === 'rpg' ? '/cidade/index.html' : '/pt';
   const response = NextResponse.redirect(new URL(destination, request.url));
   response.cookies.set(MODE_COOKIE, mode, {
     maxAge: ONE_YEAR,

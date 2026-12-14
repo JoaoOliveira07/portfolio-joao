@@ -9,7 +9,7 @@
     "testimonials": "Depoimentos",
     "contact": "Contato",
     "lab": "Lab",
-    "rpg": "Modo RPG"
+    "rpg": "Cidade 3D"
   },
   "hero": {
     "role": "Engenheiro Backend",
@@ -25,9 +25,9 @@
     },
     "cvUrl": "/cv/cv-pt.pdf",
     "rpg": {
-      "label": "Modo RPG · JOPES.EXE",
+      "label": "Cidade 3D · Godot",
       "title": "O mesmo portfólio, como uma cidade 3D",
-      "text": "Ande pela cidade, entre nos prédios e converse com quem já trabalhou comigo.",
+      "text": "Dirija pela cidade, entre nos prédios e conheça meus projetos e quem já trabalhou comigo.",
       "cta": "Explorar a cidade"
     }
   },

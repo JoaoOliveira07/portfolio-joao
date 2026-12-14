@@ -14,7 +14,7 @@ export default function middleware(request: NextRequest) {
   if (request.nextUrl.pathname === '/') {
     const mode = request.cookies.get(MODE_COOKIE)?.value;
     if (mode === 'rpg') {
-      return NextResponse.redirect(new URL('/rpg/index.html', request.url));
+      return NextResponse.redirect(new URL('/cidade/index.html', request.url));
     }
     // sem escolha salva: abre direto no portfólio (o modo RPG fica em destaque no topo da home)
     return intlMiddleware(request);
